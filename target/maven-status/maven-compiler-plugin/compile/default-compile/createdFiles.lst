@@ -1,0 +1,7 @@
+com\springboot\controller\UserController.class
+com\springboot\service\EmailServiceImpl.class
+com\springboot\DemoApplication.class
+com\springboot\controller\EmailController.class
+com\springboot\Entity\EmailDetails.class
+com\springboot\config\SecurityConfig.class
+com\springboot\service\EmailService.class
